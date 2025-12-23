@@ -1,0 +1,14 @@
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.AssemblyInfoInputs.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.AssemblyInfo.cs
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.csproj.CoreCompileInputs.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\bin\Debug\net9.0\OO.exe
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\bin\Debug\net9.0\OO.deps.json
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\bin\Debug\net9.0\OO.runtimeconfig.json
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\bin\Debug\net9.0\OO.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\bin\Debug\net9.0\OO.pdb
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\refint\OO.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.pdb
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\OO.genruntimeconfig.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\OO\obj\Debug\net9.0\ref\OO.dll

@@ -1,0 +1,14 @@
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\bin\Debug\net9.0\EditorHtml.exe
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\bin\Debug\net9.0\EditorHtml.deps.json
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\bin\Debug\net9.0\EditorHtml.runtimeconfig.json
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\bin\Debug\net9.0\EditorHtml.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\bin\Debug\net9.0\EditorHtml.pdb
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.AssemblyInfoInputs.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.AssemblyInfo.cs
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.csproj.CoreCompileInputs.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\refint\EditorHtml.dll
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.pdb
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\EditorHtml.genruntimeconfig.cache
+C:\Users\italo.silva\Documents\CSharp\balta.io\EditorHtml\obj\Debug\net9.0\ref\EditorHtml.dll
