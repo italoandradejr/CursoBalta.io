@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="row">
+    <div class="quadrado">
+        <span>Produtos Cadstrados</span>
+        <p>
+            <span>@ViewBag.ProdutosCadastrados</span>
+        </p>
+    </div>
+
+    <div class="quadrado">
+        <span>Total de Produtos em Estoque</span>
+        <p>
+            <span>@ViewBag.TotalProdutosEstoque</span>
+        </p>
+    </div>
+
+    <div class="quadrado">
+        <span>Cuidade: Estoque Baixo</span>
+        <p>
+            @foreach (var produto in ViewBag.EstoqueBaixo)
+            {
+                <span class="h1">@produto.Titulo (@produto.QuantidadeEmEstoque)</span>
+            }
+        </p>
+    </div>
+
+    <div class="quadrado">
+        <span>Ajustar Estrategia de Venta</span>
+        <p>
+            @foreach (var produto in ViewBag.AjustarEstrategiaVenda)
+            {
+                <span class="h1">@produto.Titulo (@produto.QuantidadeEmEstoque)</span>
+            }
+        </p>
+    </div>
+
+</div>
+

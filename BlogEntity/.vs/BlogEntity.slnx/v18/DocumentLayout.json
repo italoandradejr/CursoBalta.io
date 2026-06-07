@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blogentity\\blogentity\\data\\mappings\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|solutionrelative:blogentity\\data\\mappings\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blogentity\\blogentity\\data\\blogdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|solutionrelative:blogentity\\data\\blogdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blogentity\\blogentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|solutionrelative:blogentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blogentity\\blogentity\\data\\mappings\\postmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A583BA1-1F55-C710-8BE1-2EF3A2A4F8C3}|BlogEntity\\BlogEntity.csproj|solutionrelative:blogentity\\data\\mappings\\postmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Program.cs",
+              "RelativeDocumentMoniker": "BlogEntity\\Program.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Program.cs",
+              "RelativeToolTip": "BlogEntity\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T15:55:13.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlogDataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\BlogDataContext.cs",
+              "RelativeDocumentMoniker": "BlogEntity\\Data\\BlogDataContext.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\BlogDataContext.cs",
+              "RelativeToolTip": "BlogEntity\\Data\\BlogDataContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T15:35:07.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserMap.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\Mappings\\UserMap.cs",
+              "RelativeDocumentMoniker": "BlogEntity\\Data\\Mappings\\UserMap.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\Mappings\\UserMap.cs",
+              "RelativeToolTip": "BlogEntity\\Data\\Mappings\\UserMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T19:47:12.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostMap.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\Mappings\\PostMap.cs",
+              "RelativeDocumentMoniker": "BlogEntity\\Data\\Mappings\\PostMap.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlogEntity\\BlogEntity\\Data\\Mappings\\PostMap.cs",
+              "RelativeToolTip": "BlogEntity\\Data\\Mappings\\PostMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:29:48.822Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\data\\mapping\\productmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\data\\mapping\\productmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\repositorystore\\repositorystore\\repository\\abstractions\\iproductrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7941A65C-3DBD-7DB0-34A0-4FC0CC98D578}|RepositoryStore\\RepositoryStore.csproj|solutionrelative:repositorystore\\repository\\abstractions\\iproductrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductRespository.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Repository\\Abstractions\\IProductRespository.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Repository\\Abstractions\\IProductRespository.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Repository\\Abstractions\\IProductRespository.cs",
+              "RelativeToolTip": "RepositoryStore\\Repository\\Abstractions\\IProductRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:06:47.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "RepositoryStore\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:27:45.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "RepositoryStore\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T20:25:29.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Program.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Program.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Program.cs",
+              "RelativeToolTip": "RepositoryStore\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T18:59:01.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductMap.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Data\\Mapping\\ProductMap.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Data\\Mapping\\ProductMap.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Data\\Mapping\\ProductMap.cs",
+              "RelativeToolTip": "RepositoryStore\\Data\\Mapping\\ProductMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T20:32:03.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "RepositoryStore\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\RepositoryStore\\RepositoryStore\\Models\\Product.cs",
+              "RelativeToolTip": "RepositoryStore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T20:19:08.076Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3K2JzRsbrGA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\MyRazorApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Italo\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.8\\microsoft.aspnetcore.app.internal.assets.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\myrazorapp\\myrazorapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|solutionrelative:myrazorapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\myrazorapp\\myrazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|solutionrelative:myrazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\myrazorapp\\myrazorapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3762AD27-F7B4-B283-0110-377CB7AC9133}|MyRazorApp\\MyRazorApp.csproj|solutionrelative:myrazorapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyRazorApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "MyRazorApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T16:41:58.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "MyRazorApp\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "MyRazorApp\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:42:12.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "MyRazorApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\MyRazorApp\\MyRazorApp\\Program.cs",
+              "RelativeToolTip": "MyRazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T20:52:06.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
