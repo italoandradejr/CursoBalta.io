@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazingshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazingshop\\blazingshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|solutionrelative:blazingshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazingshop\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|solutionrelative:pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazingshop\\pages\\components\\productlistcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DBCA8E-1665-3FCE-1FF8-11E98CF821C2}|BlazingShop.csproj|solutionrelative:pages\\components\\productlistcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlazingShop",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\BlazingShop.csproj",
+              "RelativeDocumentMoniker": "BlazingShop.csproj",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\BlazingShop.csproj",
+              "RelativeToolTip": "BlazingShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T19:32:03.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductListComponent.razor",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Pages\\Components\\ProductListComponent.razor",
+              "RelativeDocumentMoniker": "Pages\\Components\\ProductListComponent.razor",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Pages\\Components\\ProductListComponent.razor",
+              "RelativeToolTip": "Pages\\Components\\ProductListComponent.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T18:29:11.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Products.razor",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Pages\\Products.razor",
+              "RelativeDocumentMoniker": "Pages\\Products.razor",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Pages\\Products.razor",
+              "RelativeToolTip": "Pages\\Products.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T13:05:54.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazingShop\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:05:07.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

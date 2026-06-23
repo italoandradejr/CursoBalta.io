@@ -1,0 +1,10 @@
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.csproj.AssemblyReference.cache
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.AssemblyInfoInputs.cache
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.AssemblyInfo.cs
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.csproj.CoreCompileInputs.cache
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.RazorAssemblyInfo.cache
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.RazorAssemblyInfo.cs
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\BlazingShop\obj\Debug\net7.0\BlazingShop.sourcelink.json

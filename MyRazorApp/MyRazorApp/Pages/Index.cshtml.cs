@@ -8,13 +8,15 @@ namespace MyRazorApp.Pages
         public List<Category> Categories { get; set; } = new();
         public async Task OnGet()
         {
-            await Task.Delay(5000);
+            await Task.Delay(2000);
+            for (var i = 0; i <= 100; i++)
+            {
+                Categories.Add(new Category(i, $"Categoria {i}", i * 18.95M)); // M no final para indicar que é um decimal
+            }
         }
-
         public void OnPost()
         {
         }
     }
-
     public record Category(int Id, string Title, decimal Price);
 }

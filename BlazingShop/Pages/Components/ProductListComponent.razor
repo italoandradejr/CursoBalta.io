@@ -1,0 +1,20 @@
+﻿<ul>
+    @foreach (var item in _products)
+    {
+        <li>@item.Name</li>
+    }
+</ul>
+
+@code {
+    private List<Product> _products = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+
+        for (int i = 0; i < 25; i++)
+        {
+            await Task.Delay(50);
+            _products.Add(new Product(i + 1, $"Produdo {i}", $"Descrição {i}", $"imagem {i}", i * 13.75M, 1));
+        }
+    }
+}
