@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazorshop\\blazorshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|solutionrelative:blazorshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazorshop\\components\\pages\\categories\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|solutionrelative:components\\pages\\categories\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\blazorshop\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A32897C7-AE8A-4DAD-9A0B-1AFB531B9AEA}|BlazorShop.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T19:58:38.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BlazorShop",
-              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\BlazorShop.csproj",
-              "RelativeDocumentMoniker": "BlazorShop.csproj",
-              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\BlazorShop.csproj",
-              "RelativeToolTip": "BlazorShop.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-23T19:39:41.408Z",
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\Components\\Pages\\Categories\\Create.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Categories\\Create.razor",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\BlazorShop\\Components\\Pages\\Categories\\Create.razor",
+              "RelativeToolTip": "Components\\Pages\\Categories\\Create.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T19:56:53.481Z",
               "EditorCaption": ""
             }
           ]
