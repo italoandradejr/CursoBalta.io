@@ -7,7 +7,7 @@ namespace Proj_Dima.Core.Responses
 {
     public class Response<TData>
     {
-       
+
         private readonly int _code = Configuration.DefaultStatusCode;
 
         public Response(TData data, int code = Configuration.DefaultStatusCode, string? message = null)

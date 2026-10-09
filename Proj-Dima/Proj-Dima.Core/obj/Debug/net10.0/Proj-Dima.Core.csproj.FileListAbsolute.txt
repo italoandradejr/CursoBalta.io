@@ -10,3 +10,4 @@ C:\Users\Italo\Documents\Csharp\CursoBalta.io\Proj-Dima\Proj-Dima.Core\obj\Debug
 C:\Users\Italo\Documents\Csharp\CursoBalta.io\Proj-Dima\Proj-Dima.Core\obj\Debug\net10.0\refint\Proj-Dima.Core.dll
 C:\Users\Italo\Documents\Csharp\CursoBalta.io\Proj-Dima\Proj-Dima.Core\obj\Debug\net10.0\Proj-Dima.Core.pdb
 C:\Users\Italo\Documents\Csharp\CursoBalta.io\Proj-Dima\Proj-Dima.Core\obj\Debug\net10.0\ref\Proj-Dima.Core.dll
+C:\Users\Italo\Documents\Csharp\CursoBalta.io\Proj-Dima\Proj-Dima.Core\obj\Debug\net10.0\Proj-Dim.9483C7A8.Up2Date

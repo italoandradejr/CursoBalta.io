@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.api\\endpoints\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|solutionrelative:proj-dima.api\\endpoints\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.core\\responses\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|solutionrelative:proj-dima.core\\responses\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.api\\endpoints\\transactions\\gettrasactionsbyperiodendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|solutionrelative:proj-dima.api\\endpoints\\transactions\\gettrasactionsbyperiodendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.core\\responses\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|solutionrelative:proj-dima.core\\responses\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.api\\endpoints\\categories\\getallcategoriesendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C7DCE3A-2D36-89AF-213A-60F469DFA8D2}|Proj-Dima.Api\\Proj-Dima.Api.csproj|solutionrelative:proj-dima.api\\endpoints\\categories\\getallcategoriesendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|c:\\users\\italo\\documents\\csharp\\cursobalta.io\\proj-dima\\proj-dima.core\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3A4CB3-C2D1-213B-EA68-E8AB8242E316}|Proj-Dima.Core\\Proj-Dima.Core.csproj|solutionrelative:proj-dima.core\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,40 +30,42 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Endpoint.cs",
-              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Endpoint.cs",
-              "RelativeDocumentMoniker": "Proj-Dima.Api\\Endpoints\\Endpoint.cs",
-              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Endpoint.cs",
-              "RelativeToolTip": "Proj-Dima.Api\\Endpoints\\Endpoint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA+AAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Configuration.cs",
+              "RelativeDocumentMoniker": "Proj-Dima.Core\\Configuration.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Configuration.cs",
+              "RelativeToolTip": "Proj-Dima.Core\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-03T20:09:25.826Z",
+              "WhenOpened": "2026-10-08T20:40:34.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GetAllCategoriesEndpoint.cs",
-              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Categories\\GetAllCategoriesEndpoint.cs",
-              "RelativeDocumentMoniker": "Proj-Dima.Api\\Endpoints\\Categories\\GetAllCategoriesEndpoint.cs",
-              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Categories\\GetAllCategoriesEndpoint.cs",
-              "RelativeToolTip": "Proj-Dima.Api\\Endpoints\\Categories\\GetAllCategoriesEndpoint.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Responses\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "Proj-Dima.Core\\Responses\\PagedResponse.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Responses\\PagedResponse.cs",
+              "RelativeToolTip": "Proj-Dima.Core\\Responses\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAB0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-03T19:59:30.291Z"
+              "WhenOpened": "2026-10-08T20:38:50.352Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "GetTrasactionsByPeriodEndpoint.cs",
-              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Transactions\\GetTrasactionsByPeriodEndpoint.cs",
-              "RelativeDocumentMoniker": "Proj-Dima.Api\\Endpoints\\Transactions\\GetTrasactionsByPeriodEndpoint.cs",
-              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Api\\Endpoints\\Transactions\\GetTrasactionsByPeriodEndpoint.cs",
-              "RelativeToolTip": "Proj-Dima.Api\\Endpoints\\Transactions\\GetTrasactionsByPeriodEndpoint.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB0AAAA7AAAAAAAAAA==",
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Responses\\Response.cs",
+              "RelativeDocumentMoniker": "Proj-Dima.Core\\Responses\\Response.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\Csharp\\CursoBalta.io\\Proj-Dima\\Proj-Dima.Core\\Responses\\Response.cs",
+              "RelativeToolTip": "Proj-Dima.Core\\Responses\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-03T19:59:04.415Z"
+              "WhenOpened": "2026-10-08T19:56:40.866Z",
+              "EditorCaption": ""
             }
           ]
         }

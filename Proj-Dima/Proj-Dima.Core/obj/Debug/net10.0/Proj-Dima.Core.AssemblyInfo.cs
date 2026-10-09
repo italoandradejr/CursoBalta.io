@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Proj-Dima.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78da888efb8bb5d3e72fed5dd2313d71cb5adcce")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d713ccccc3c2d21ed8d7fa43be9bfd39b745543")]
 [assembly: System.Reflection.AssemblyProductAttribute("Proj-Dima.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Proj-Dima.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
